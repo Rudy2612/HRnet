@@ -1,0 +1,21 @@
+{
+  "name": "hr-select",
+  "version": "1.0.0",
+  "main": "dist/hr-select.umd.js",
+  "module": "dist/hr-select.mjs",
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "prop-types": ">=15",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.3"
+  }
+}

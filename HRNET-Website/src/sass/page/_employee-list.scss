@@ -1,0 +1,11 @@
+.list__header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.list__header--align {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 20px;
+}

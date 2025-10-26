@@ -1,0 +1,61 @@
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table thead {
+    padding: 10px;
+    border-bottom: 2px solid black;
+    text-align: left;
+}
+
+.table thead th {
+    user-select: none;
+    cursor: pointer;
+}
+
+.table td {
+    cursor: pointer;
+}
+
+.table__sort {
+    display: flex;
+    flex-direction: column;
+}
+
+.table-property {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.table__options {
+    display: flex;
+    justify-content: space-between;
+}
+
+.table__item {
+    height: 40px;
+}
+
+.table__item--color {
+    background-color: #7c7c7c17;
+}
+
+.table__pagination {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.table__pagination button {
+    width: 30px;
+    height: 30px;
+}
+
+.table__pagination span {
+    color: #7c7c7c;
+    user-select: none;
+    cursor: pointer;
+}
